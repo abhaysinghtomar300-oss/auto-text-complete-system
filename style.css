@@ -1,0 +1,86 @@
+/* Style for the body */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('background.jpg') no-repeat center center fixed; /* Background image */
+  background-size: cover; /* Cover the whole viewport */
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  flex-direction: column; /* Stack elements vertically */
+  align-items: center; /* Horizontally center elements */
+}
+
+/* Heading at the top */
+h1.page-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 20px 0; /* Add spacing above and below */
+  color: #000000;
+}
+
+/* Wrapper for centering only the autocomplete-container */
+.center-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1; /* Makes the wrapper take up the remaining vertical space */
+  width: 100%;
+}
+
+/* Autocomplete container box styling */
+.autocomplete-container {
+  width: 400px;
+  background-color: rgb(0, 0, 0);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+/* Heading inside the container */
+.autocomplete-container h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #fffefe;
+}
+
+/* Input field styling */
+#autocomplete-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box; /* Ensures the padding is included in the width */
+}
+
+#autocomplete-input:focus {
+  border-color: #6666ff;
+}
+
+/* Suggestion list styling */
+#suggestions-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual suggestion item */
+#suggestions-list li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#suggestions-list li:hover {
+  background-color: #636262;
+}
