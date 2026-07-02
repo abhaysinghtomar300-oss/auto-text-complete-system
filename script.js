@@ -55,7 +55,6 @@ class Trie {
 const trie = new Trie();
 const words = ["apple", "app", "application", "banana", "band", "bandana", "cat", "catalog", "caterpillar", "aditya", "money", "abhay", "shivam", "virat kohli", "christiano ronaldo", "justin bieber", "hrithik roshan", "tom cruise","Sunny"];
 words.forEach(word => trie.insert(word));
-
 // DOM Elements
 const input = document.getElementById("autocomplete-input");
 const suggestionsList = document.getElementById("suggestions-list");

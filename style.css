@@ -3,7 +3,7 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background: url('background.jpg') no-repeat center center fixed; /* Background image */
+  background: url('back.png') no-repeat center center fixed; /* Background image */
   background-size: cover; /* Cover the whole viewport */
   height: 100vh; /* Full viewport height */
   display: flex;
@@ -13,7 +13,7 @@ body {
 
 /* Heading at the top */
 h1.page-title {
-  font-size: 32px;
+  font-size: 60px;
   font-weight: bold;
   margin: 20px 0; /* Add spacing above and below */
   color: #000000;
